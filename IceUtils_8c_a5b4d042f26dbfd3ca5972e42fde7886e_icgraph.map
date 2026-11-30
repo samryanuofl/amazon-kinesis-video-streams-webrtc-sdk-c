@@ -1,0 +1,11 @@
+<map id="transactionIdStoreClear" name="transactionIdStoreClear">
+<area shape="rect" id="Node000001" title=" " alt="" coords="812,32,987,60"/>
+<area shape="rect" id="Node000002" href="$TurnConnectionStateMachine_8c.html#a5c61ccb7252c9817f61ba2e842b119a6" title=" " alt="" coords="564,5,732,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="795,35,733,31,733,25,800,35"/>
+<area shape="rect" id="Node000003" href="$IceAgent_8c.html#aa7d29b9e7deadd910819b68c115219d1" title=" " alt="" coords="532,57,764,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="799,56,765,62,765,57,794,56"/>
+<area shape="rect" id="Node000004" href="$IceAgent_8c.html#a8d811662404803fa38a7d691516c9de8" title=" " alt="" coords="259,57,484,85"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="514,71,485,74,484,69,519,71"/>
+<area shape="rect" id="Node000005" href="$IceAgentStateMachine_8c.html#a5431027d18e1397eb1dfc8953099dbf6" title=" " alt="" coords="5,49,211,94"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="241,71,211,74,211,69,246,71"/>
+</map>

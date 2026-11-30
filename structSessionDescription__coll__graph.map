@@ -1,0 +1,21 @@
+<map id="SessionDescription" name="SessionDescription">
+<area shape="rect" id="Node000001" title=" " alt="" coords="585,408,763,703"/>
+<area shape="rect" id="Node000002" href="$structSdpOrigin.html" title=" " alt="" coords="5,206,129,324"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,321,105,354,129,382,180,418,235,450,293,475,352,497,468,526,571,545,566,546,467,532,350,502,291,480,232,454,177,423,126,386,101,357,86,326"/>
+<area shape="rect" id="Node000003" href="$structSdpConnectionInformation.html" title=" " alt="" coords="136,5,319,122"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="224,120,224,241,229,296,241,333,272,373,309,408,350,438,394,464,485,504,571,533,566,533,483,509,391,469,347,443,305,412,268,377,237,336,224,297,219,242,222,125"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="134,79,104,89,72,103,43,123,20,148,13,168,17,191,11,191,8,168,15,145,39,119,69,99,102,84,137,75"/>
+<area shape="rect" id="Node000008" href="$structSdpMediaDescription.html" title=" " alt="" coords="961,195,1136,335"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="319,87,493,129,694,169,764,175,820,174,875,176,943,193,948,196,943,197,941,198,874,181,820,179,764,180,693,174,492,134,320,92"/>
+<area shape="rect" id="Node000004" href="$structSdpTimeDescription.html" title=" " alt="" coords="442,218,584,312"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="510,310,513,347,522,383,545,425,576,466,571,465,541,428,517,385,508,348,507,314"/>
+<area shape="rect" id="Node000005" href="$structSdpTimeZone.html" title=" " alt="" coords="607,218,741,312"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="676,310,676,392,672,390,672,314"/>
+<area shape="rect" id="Node000006" href="$structSdpEncryptionKey.html" title=" " alt="" coords="761,16,904,111"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="828,109,786,384,773,414,769,411,781,383,824,113"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="862,108,887,140,914,169,950,198,944,198,911,173,883,143,861,113"/>
+<area shape="rect" id="Node000007" href="$structSdpAttributes.html" title=" " alt="" coords="1057,16,1179,111"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="1152,108,1168,145,1182,181,1192,216,1192,238,1186,264,1173,296,1151,336,1117,381,1076,420,1029,452,979,479,927,501,875,519,780,542,779,537,874,514,925,496,976,475,1026,448,1072,416,1113,378,1146,333,1168,294,1181,262,1187,237,1187,217,1177,183,1164,147,1150,113"/>
+<area shape="poly" id="edge11_Node000008_Node000007" title=" " alt="" coords="1081,109,1062,147,1054,181,1049,177,1058,145,1077,113"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="964,332,778,478,775,473,959,334"/>
+</map>
